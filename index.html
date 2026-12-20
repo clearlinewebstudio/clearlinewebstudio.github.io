@@ -124,6 +124,71 @@
       .kit-card .btn-outline-light:hover{background:#eef6f0;color:#0b5636;border-color:#0f6b45}
       .kit-card .btn-sky{background:#d97706;color:#fff}
       .kit-card .btn-sky:hover{background:#b45309;color:#fff}
+
+      /* Path D: Local SEO & Google Business Profile Tune-Up */
+      .pricing-head { max-width: 44rem; margin-bottom: 1.8rem; }
+      .service-cards { display: grid; gap: 1.2rem; grid-template-columns: 1fr; align-items: stretch; }
+      .service-cards .price-card { display: flex; flex-direction: column; position: relative; overflow: hidden; }
+      .service-cards .price-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: #0f6b45; }
+      .service-cards .seo-card::before { background: linear-gradient(90deg, #d97706, #f59e0b); }
+      .service-cards .price-card ul { flex: 1 1 auto; }
+      .price-kicker { color: #0f6b45; font-family: var(--font-display); letter-spacing: .02em; }
+      .seo-card .price-kicker { color: #b45309; }
+      .service-cards .price span { color: #14263d; }
+      .price-lead { color: #4b5563; margin: .2rem 0 .9rem; }
+      .price-note { margin: .9rem 0 0; font-size: .92rem; color: #5b6472; }
+      .price-card .btn-amber { background: #d97706; color: #fff; box-shadow: 0 10px 22px -12px rgba(217,119,6,.8); }
+      .price-card .btn-amber:hover { background: #b45309; color: #fff; }
+      @media (min-width: 820px) { .service-cards { grid-template-columns: repeat(2, 1fr); } }
+      @media (max-width: 759px) { .service-cards .price-actions .btn { width: 100%; } }
+
+      /* Clearline Assistant chat widget */
+      .cl-launch { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 55; display: inline-flex; align-items: center; gap: .5rem; min-height: 50px; padding: .7rem 1.1rem .7rem .95rem; border: 2px solid #fcd9a0; border-radius: 999px; background: #0f6b45; color: #fff; font-family: var(--font-display); font-weight: 600; font-size: .98rem; cursor: pointer; box-shadow: 0 14px 30px -12px rgba(15,60,40,.7); transition: transform .15s ease, background .15s ease; }
+      .cl-launch:hover { background: #0b5636; transform: translateY(-1px); }
+      .cl-launch svg { width: 22px; height: 22px; flex: none; }
+      .cl-launch[aria-expanded="true"] { display: none; }
+      .cl-panel { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 56; width: min(360px, calc(100vw - 32px)); height: min(600px, calc(100dvh - 32px - env(safe-area-inset-bottom, 0px))); display: flex; flex-direction: column; background: #fffdf9; border: 1px solid #eadfcd; border-radius: 22px; overflow: hidden; box-shadow: 0 28px 60px -22px rgba(60,40,15,.5); }
+      .cl-panel[hidden] { display: none; }
+      .cl-head { display: flex; align-items: center; gap: .7rem; padding: .85rem 1rem; background: #162a22; color: #fff; }
+      .cl-avatar { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: #0f6b45; border: 2px solid #fcd9a0; color: #fff; font-family: var(--font-display); font-weight: 700; flex: none; }
+      .cl-head-text { flex: 1; min-width: 0; }
+      .cl-head-text strong { display: block; font-family: var(--font-display); font-size: 1rem; line-height: 1.2; }
+      .cl-head-text small { display: flex; align-items: center; gap: .35rem; color: #d7e3db; font-size: .8rem; }
+      .cl-head-text small::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #34d399; }
+      .cl-close { width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.25); background: transparent; color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer; flex: none; }
+      .cl-close:hover { background: rgba(255,255,255,.12); }
+      .cl-log { flex: 1 1 auto; overflow-y: auto; padding: 1rem .9rem .6rem; display: flex; flex-direction: column; gap: .6rem; background: #fbf7f0; overscroll-behavior: contain; }
+      .cl-msg { max-width: 88%; padding: .6rem .85rem; border-radius: 16px; font-size: .96rem; line-height: 1.5; overflow-wrap: anywhere; }
+      .cl-msg p { margin: 0 0 .45rem; }
+      .cl-msg p:last-child { margin-bottom: 0; }
+      .cl-msg ul { margin: .2rem 0 .45rem; padding-left: 1.1rem; }
+      .cl-msg a { color: #0b5636; font-weight: 600; }
+      .cl-bot { align-self: flex-start; background: #fffdf9; border: 1px solid #eadfcd; color: #334155; border-bottom-left-radius: 6px; }
+      .cl-user { align-self: flex-end; background: #0f6b45; color: #fff; border-bottom-right-radius: 6px; }
+      .cl-chips { display: flex; flex-wrap: wrap; gap: .4rem; align-self: flex-start; max-width: 100%; }
+      .cl-chip { border: 1px solid #cdbfa6; background: #fffdf9; color: #0b5636; border-radius: 999px; padding: .38rem .75rem; font: inherit; font-size: .88rem; font-weight: 600; cursor: pointer; }
+      .cl-chip:hover { border-color: #0f6b45; background: #eef6f0; }
+      .cl-chip-primary { background: #fde9c8; border-color: #f0c98a; color: #92400e; }
+      .cl-form { align-self: stretch; max-width: 100%; background: #fffdf9; border: 1px solid #eadfcd; border-radius: 16px; padding: .85rem; display: grid; gap: .55rem; }
+      .cl-form label { display: grid; gap: .2rem; font-size: .86rem; font-weight: 600; color: #3f4a5a; }
+      .cl-form input, .cl-form select { width: 100%; min-width: 0; min-height: 42px; padding: .45rem .65rem; border: 1px solid #dccfb9; border-radius: 10px; background: #fff; color: #14263d; font: inherit; font-size: 16px; }
+      .cl-form .cl-send-mail { min-height: 44px; border: 0; border-radius: 999px; background: #0f6b45; color: #fff; font-family: var(--font-display); font-weight: 600; font-size: .95rem; cursor: pointer; text-align: center; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; padding: .5rem .9rem; }
+      .cl-form .cl-send-mail:hover { background: #0b5636; color: #fff; }
+      .cl-copy { min-height: 38px; border: 1px dashed #cdbfa6; border-radius: 999px; background: transparent; color: #3f4a5a; font: inherit; font-size: .86rem; font-weight: 600; cursor: pointer; }
+      .cl-copy:hover { border-color: #0f6b45; color: #0b5636; }
+      .cl-copy-status { font-size: .82rem; color: #0b5636; min-height: 1em; margin: 0; }
+      .cl-input-row { display: flex; gap: .45rem; padding: .65rem .7rem; border-top: 1px solid #f0e6d6; background: #fffdf9; }
+      .cl-input-row input { flex: 1; min-width: 0; min-height: 44px; padding: .5rem .85rem; border: 1px solid #dccfb9; border-radius: 999px; background: #fff; color: #14263d; font: inherit; font-size: 16px; }
+      .cl-input-row button { width: 44px; height: 44px; border-radius: 50%; border: 0; background: #d97706; color: #fff; display: grid; place-items: center; cursor: pointer; flex: none; }
+      .cl-input-row button:hover { background: #b45309; }
+      .cl-input-row button svg { width: 20px; height: 20px; }
+      .cl-foot { margin: 0; padding: 0 .8rem .55rem; background: #fffdf9; font-size: .74rem; color: #8a8175; text-align: center; }
+      .cl-launch:focus-visible, .cl-close:focus-visible, .cl-chip:focus-visible, .cl-input-row button:focus-visible { outline: 3px solid #d97706; outline-offset: 2px; }
+      @media (max-width: 480px) {
+        .cl-launch { right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); }
+        .cl-panel { right: 10px; left: 10px; width: auto; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); height: min(640px, calc(100dvh - 20px - env(safe-area-inset-bottom, 0px))); border-radius: 20px; }
+      }
+      @media (prefers-reduced-motion: reduce) { .cl-launch { transition: none; } }
       @media (min-width:760px){.live-demos{grid-template-columns:repeat(2,1fr)}}
       @media (max-width:759px){.ld-body .btn{align-self:stretch;text-align:center}}
     </style>
@@ -152,6 +217,8 @@
           <a href="#how">How It Works</a>
           <a href="#samples">Live Demos</a>
           <a href="#templates">Templates &amp; Kits</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#local-seo">Local SEO</a>
           <a href="#faq">FAQ</a>
           <a
             class="btn btn-primary header-cta"
@@ -517,7 +584,7 @@
                 <li>Branded Estimate</li>
                 <li>Invoice</li>
                 <li>Change Order Form</li>
-                <li>Expense Tracker</li>
+                <li>Revenue &amp; Profit Tracker</li>
                 <li>Quick-Start Guide</li>
               </ul>
               <a
@@ -578,40 +645,73 @@
       </section>
 
       <section class="section" id="pricing" aria-labelledby="pricing-title">
-        <div class="wrap pricing-grid">
-          <div>
+        <div class="wrap">
+          <div class="pricing-head">
             <p class="eyebrow">Simple Pricing</p>
-            <h2 id="pricing-title">One landing page. One price.</h2>
+            <h2 id="pricing-title">Two services. Two flat prices.</h2>
             <p class="section-intro">
-              Review a free homepage preview first. If you want to keep the page, the
-              price is $99 flat.
+              Start free either way. Review a free homepage preview or a free Local SEO
+              mini audit first, then pay a one-time flat fee only if you want to go ahead.
             </p>
           </div>
 
-          <article class="price-card">
-            <p class="price-kicker">Landing page redesign</p>
-            <p class="price"><span>$99</span> flat, one-time</p>
-            <ul>
-              <li>Mobile-first homepage based on the preview you approved</li>
-              <li>Click-to-call, hours, services, and contact details</li>
-              <li>No monthly fees and no contracts</li>
-              <li>Pay only if you want to keep it</li>
-            </ul>
-            <div class="price-actions">
-              <a
-                class="btn btn-primary"
-                href="https://www.paypal.com/ncp/payment/PLB-2P6FM36NXXJ5"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Pay $99 with PayPal</a
-              >
-              <a
-                class="btn btn-secondary"
-                href="mailto:rhyleherrera2509@gmail.com?subject=Free%20Homepage%20Preview%20Request"
-                >Request a Free Preview</a
-              >
-            </div>
-          </article>
+          <div class="service-cards">
+            <article class="price-card">
+              <p class="price-kicker">Mobile-Friendly Landing Page</p>
+              <p class="price"><span>$99</span> flat, one-time</p>
+              <p class="price-lead">
+                A clean, phone-friendly homepage for your business. See your free preview
+                first and pay only if you want to keep it.
+              </p>
+              <ul>
+                <li>Mobile-first homepage based on the preview you approved</li>
+                <li>Click-to-call, hours, services, and contact details</li>
+                <li>No monthly fees and no contracts</li>
+                <li>Pay only if you want to keep it</li>
+              </ul>
+              <div class="price-actions">
+                <a
+                  class="btn btn-primary"
+                  href="https://www.paypal.com/ncp/payment/PLB-2P6FM36NXXJ5"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Pay $99 with PayPal</a
+                >
+                <a
+                  class="btn btn-secondary"
+                  href="mailto:rhyleherrera2509@gmail.com?subject=Free%20Homepage%20Preview%20Request"
+                  >Request a Free Preview</a
+                >
+              </div>
+            </article>
+
+            <article class="price-card seo-card" id="local-seo" aria-labelledby="local-seo-title">
+              <p class="price-kicker" id="local-seo-title">Local SEO &amp; Google Business Profile Tune-Up</p>
+              <p class="price"><span>$79</span> flat, one-time</p>
+              <p class="price-lead">
+                Get found by more nearby customers on Google Search and Maps. You get a free
+                1-page Local SEO &amp; Google Business Profile mini audit first, with no
+                strings attached.
+              </p>
+              <ul>
+                <li>Copy-paste optimized Google Business Profile description</li>
+                <li>Primary &amp; secondary categories, plus a services list</li>
+                <li>Review-request and review-reply templates</li>
+                <li>Website title &amp; meta tag local SEO checklist</li>
+              </ul>
+              <div class="price-actions">
+                <a
+                  class="btn btn-amber"
+                  href="mailto:rhyleherrera2509@gmail.com?subject=Free%20Local%20SEO%20%26%20GBP%20Mini%20Audit&amp;body=Hi%20Clearline%2C%0A%0AI%27d%20like%20a%20free%20Local%20SEO%20%26%20Google%20Business%20Profile%20mini%20audit.%0A%0ABusiness%20name%3A%0AWebsite%3A%0ACity%20%2F%20service%20area%3A%0A"
+                  >Request a free mini audit</a
+                >
+              </div>
+              <p class="price-note">
+                $79 USD one-time flat fee, only if you want the full done-for-you fix pack.
+                No monthly retainer, and no logins or passwords needed.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -741,6 +841,345 @@
         <p>© 2026 Clearline Web Studio</p>
       </div>
     </footer>
+
+    <button class="cl-launch" id="cl-launch" type="button" aria-expanded="false" aria-controls="cl-panel" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+      </svg>
+      <span>Ask Clearline</span>
+    </button>
+
+    <section class="cl-panel" id="cl-panel" role="dialog" aria-modal="false" aria-labelledby="cl-title" hidden>
+      <header class="cl-head">
+        <span class="cl-avatar" aria-hidden="true">C</span>
+        <div class="cl-head-text">
+          <strong id="cl-title">Clearline Assistant</strong>
+          <small>Usually replies right away</small>
+        </div>
+        <button class="cl-close" id="cl-close" type="button" aria-label="Close chat">&times;</button>
+      </header>
+      <div class="cl-log" id="cl-log" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <form class="cl-input-row" id="cl-input-form" autocomplete="off">
+        <label class="sr-only" for="cl-input">Type your question</label>
+        <input id="cl-input" name="q" type="text" placeholder="Ask about pricing, kits, delivery…" maxlength="300" />
+        <button type="submit" aria-label="Send question">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 2 11 13" /><path d="M22 2 15 22l-4-9-9-4 20-7z" /></svg>
+        </button>
+      </form>
+      <p class="cl-foot">Automated helper · For anything custom, email rhyleherrera2509@gmail.com</p>
+    </section>
+
+    <script>
+      /* Clearline Assistant: static, rule-based chat helper (no API keys, no tracking) */
+      (function () {
+        var EMAIL = "rhyleherrera2509@gmail.com";
+        var launch = document.getElementById("cl-launch");
+        var panel = document.getElementById("cl-panel");
+        var closeBtn = document.getElementById("cl-close");
+        var log = document.getElementById("cl-log");
+        var form = document.getElementById("cl-input-form");
+        var input = document.getElementById("cl-input");
+        if (!launch || !panel || !log || !form || !input) return;
+        var greeted = false;
+
+        var GUMROAD = {
+          contractor: "https://rhyleh.gumroad.com/l/contractor-estimate-invoice-kit",
+          cleaning: "https://rhyleh.gumroad.com/l/cleaning-business-quote-calculator",
+          bundle: "https://rhyleh.gumroad.com/l/home-services-paperwork-bundle"
+        };
+
+        function el(tag, cls, text) {
+          var n = document.createElement(tag);
+          if (cls) n.className = cls;
+          if (text != null) n.textContent = text;
+          return n;
+        }
+        function link(href, text, external) {
+          var a = el("a", null, text);
+          a.href = href;
+          if (external) { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+          return a;
+        }
+        function mailLink(subject, text) {
+          return link("mailto:" + EMAIL + (subject ? "?subject=" + encodeURIComponent(subject) : ""), text || EMAIL, false);
+        }
+        function scrollDown() { log.scrollTop = log.scrollHeight; }
+
+        function userMsg(text) {
+          log.appendChild(el("div", "cl-msg cl-user", text));
+          scrollDown();
+        }
+        /* parts: array of strings or DOM nodes; each top-level array item after the first starts a new paragraph */
+        function botMsg(paragraphs) {
+          var m = el("div", "cl-msg cl-bot");
+          paragraphs.forEach(function (parts) {
+            var p = el("p");
+            (Array.isArray(parts) ? parts : [parts]).forEach(function (part) {
+              p.appendChild(typeof part === "string" ? document.createTextNode(part) : part);
+            });
+            m.appendChild(p);
+          });
+          log.appendChild(m);
+          scrollDown();
+          return m;
+        }
+        function listMsg(intro, items, outro) {
+          var m = el("div", "cl-msg cl-bot");
+          if (intro) m.appendChild(el("p", null, intro));
+          var ul = el("ul");
+          items.forEach(function (parts) {
+            var li = el("li");
+            (Array.isArray(parts) ? parts : [parts]).forEach(function (part) {
+              li.appendChild(typeof part === "string" ? document.createTextNode(part) : part);
+            });
+            ul.appendChild(li);
+          });
+          m.appendChild(ul);
+          if (outro) {
+            var p = el("p");
+            (Array.isArray(outro) ? outro : [outro]).forEach(function (part) {
+              p.appendChild(typeof part === "string" ? document.createTextNode(part) : part);
+            });
+            m.appendChild(p);
+          }
+          log.appendChild(m);
+          scrollDown();
+          return m;
+        }
+
+        var CHIPS = [
+          { label: "$99 Landing Page", intent: "landing" },
+          { label: "$79 Local SEO Tune-Up", intent: "seo" },
+          { label: "Paperwork Kits ($19–$35)", intent: "kits" },
+          { label: "How the free preview works", intent: "preview" },
+          { label: "Request a free preview", intent: "request", primary: true }
+        ];
+        function showChips() {
+          var wrap = el("div", "cl-chips");
+          wrap.setAttribute("role", "group");
+          wrap.setAttribute("aria-label", "Quick replies");
+          CHIPS.forEach(function (c) {
+            var b = el("button", "cl-chip" + (c.primary ? " cl-chip-primary" : ""), c.label);
+            b.type = "button";
+            b.addEventListener("click", function () {
+              userMsg(c.label);
+              handleIntent(c.intent);
+            });
+            wrap.appendChild(b);
+          });
+          log.appendChild(wrap);
+          scrollDown();
+        }
+
+        function greet() {
+          if (greeted) return;
+          greeted = true;
+          botMsg([
+            "Hi there! 👋 I'm the Clearline Assistant.",
+            "I can answer quick questions about our $99 landing pages, the $79 Local SEO tune-up, and our paperwork kits. Tap a topic or type your question."
+          ]);
+          showChips();
+        }
+
+        function answers() {
+          return {
+            landing: function () {
+              botMsg([
+                "Our Mobile-Friendly Landing Page is $99 USD flat, one-time, with no monthly fees and no contracts.",
+                "You see a free homepage preview first and only pay if you love it. You can see real examples in the Live Demos section of this page."
+              ]);
+              var m = botMsg([["Want one? ", link("#samples", "See the live demos"), " or "]]);
+              var b = el("button", "cl-chip cl-chip-primary", "Request a free preview");
+              b.type = "button";
+              b.addEventListener("click", function () { handleIntent("request", "landing"); });
+              m.lastChild.appendChild(b);
+            },
+            seo: function () {
+              botMsg([
+                "The Local SEO & Google Business Profile Tune-Up is $79 USD flat, one-time.",
+                "We start with a free 1-page mini audit, no strings attached. If you want the full done-for-you fix pack, it includes a copy-paste optimized Google Business Profile description, primary & secondary categories plus a services list, review-request and review-reply templates, and a website title/meta local SEO checklist.",
+                "No monthly retainer, and we never need your logins or passwords."
+              ]);
+              var m = botMsg([["Want the free mini audit? "]]);
+              var b = el("button", "cl-chip cl-chip-primary", "Request a free mini audit");
+              b.type = "button";
+              b.addEventListener("click", function () { handleIntent("request", "seo"); });
+              m.lastChild.appendChild(b);
+            },
+            kits: function () {
+              listMsg("Our digital paperwork kits are one-time downloads on Gumroad:", [
+                [link(GUMROAD.contractor, "Contractor Estimate & Invoice Kit — $24", true)],
+                [link(GUMROAD.cleaning, "Cleaning Business Quote Calculator & Pricing Kit — $19", true)],
+                [link(GUMROAD.bundle, "Home Services Paperwork Bundle — $35", true), " (both kits, saves $8 vs. $43 bought separately)"]
+              ], "No monthly SaaS subscription.");
+            },
+            preview: function () {
+              botMsg([
+                "Easy: email your current website or a few business details to " + EMAIL + ". Within 48 hours you get a free, mobile-friendly homepage preview built with your real business info.",
+                "If you love it, it's $99 flat to keep. If not, you owe nothing."
+              ]);
+            },
+            turnaround: function () {
+              botMsg(["Turnaround is within 48 hours, both for the free homepage preview and for delivery after you approve and pay."]);
+            },
+            payment: function () {
+              botMsg(["You can pay with PayPal or major credit/debit cards through PayPal checkout. The paperwork kits are bought on Gumroad, which also accepts major cards."]);
+            },
+            delivery: function () {
+              botMsg([
+                "After you approve the preview and pay, we deliver the finished landing page as a clean standalone HTML/CSS zip with a 1-page setup guide.",
+                "You can upload it to your existing host, or host it free on Netlify or GitHub Pages."
+              ]);
+            },
+            revisions: function () {
+              botMsg([["Happy to help with revisions or custom requests. Just reply in your preview email thread or write to ", mailLink("Clearline question"), " and we'll get back to you."]]);
+            },
+            contact: function () {
+              botMsg([["You can reach us anytime at ", mailLink(""), ". Or use the quick request below and we'll reply within 48 hours."]]);
+            },
+            fallback: function () {
+              botMsg([["Sorry, I'm not sure about that one. You can email ", mailLink("Clearline question"), " directly and a real person will reply, or tap one of the topics below."]]);
+              showChips();
+            }
+          };
+        }
+        var A = answers();
+
+        function handleIntent(intent, preset) {
+          if (intent === "request") { showRequestForm(preset); return; }
+          (A[intent] || A.fallback)();
+        }
+
+        function detect(text) {
+          var q = " " + text.toLowerCase().replace(/[^a-z0-9$&\s-]/g, " ").replace(/\s+/g, " ") + " ";
+          var has = function (re) { return re.test(q); };
+          var seo = has(/\bseo\b|google business|business profile|\bgbp\b|google maps|mini ?audit|tune ?up|\$?79\b|local search|ranking/);
+          var kits = has(/\bkits?\b|template|spreadsheet|excel|gumroad|bundle|paperwork|invoice|estimate|calculator|\$?(19|24|35)\b/);
+          var landing = has(/landing|website|web ?site|\bsite\b|homepage|home page|redesign|\$?99\b/);
+          var previewWord = has(/preview|sample|demo/);
+
+          if (has(/get started|sign me up|i want (one|a preview|to start)|request (a )?(free )?(preview|audit|mini)|contact|reach you|talk to|get in touch|interested|hire/)) return "request";
+          if (seo) return "seo";
+          if (has(/how long|turnaround|how fast|how soon|when will|48|delivery time/)) return "turnaround";
+          if (has(/pay|payment|paypal|credit card|debit|card/)) return "payment";
+          if (has(/host|hosting|netlify|github|deliver|delivery|zip|upload|receive the|get the (site|files)/)) return "delivery";
+          if (kits) return "kits";
+          if (has(/revision|revise|change|edit|custom|tweak/)) return "revisions";
+          if (previewWord && has(/how|work|free/)) return "preview";
+          if (landing || has(/price|pricing|cost|how much|fee|monthly/)) return "landing";
+          if (previewWord) return "preview";
+          if (has(/email|hello|\bhi\b|\bhey\b/)) return "contact";
+          return "fallback";
+        }
+
+        function showRequestForm(preset) {
+          botMsg(["Sure! Fill in these quick details and I'll prepare an email for you to send. No payment or commitment."]);
+          var f = el("form", "cl-form");
+          f.setAttribute("aria-label", "Quick request");
+          var id = "cl-req-" + Date.now();
+
+          function field(labelText, type, name, ph) {
+            var lab = el("label", null, labelText);
+            var inp = el("input");
+            inp.type = type; inp.name = name; inp.placeholder = ph; inp.id = id + "-" + name;
+            lab.htmlFor = inp.id;
+            lab.appendChild(inp);
+            f.appendChild(lab);
+            return inp;
+          }
+          var biz = field("Business name", "text", "business", "e.g. Northside Plumbing");
+          var url = field("Website URL (or \"none\")", "text", "website", "e.g. yourbusiness.com");
+
+          var lab = el("label", null, "Service");
+          var sel = el("select");
+          sel.name = "service"; sel.id = id + "-service";
+          [["landing", "$99 Landing Page Preview"], ["seo", "$79 Local SEO Mini Audit"]].forEach(function (o) {
+            var opt = el("option", null, o[1]); opt.value = o[0]; sel.appendChild(opt);
+          });
+          if (preset === "seo") sel.value = "seo";
+          lab.htmlFor = sel.id;
+          lab.appendChild(sel);
+          f.appendChild(lab);
+
+          var send = el("a", "cl-send-mail", "Open pre-filled email");
+          send.href = "#";
+          function buildMailto() {
+            var isSeo = sel.value === "seo";
+            var subject = isSeo ? "Free Local SEO & GBP Mini Audit" : "Free Homepage Preview Request";
+            var body = "Hi Clearline,\n\nI'd like a " + (isSeo ? "free Local SEO & Google Business Profile mini audit" : "free homepage preview") + ".\n\n" +
+              "Business name: " + (biz.value.trim() || "") + "\n" +
+              "Website: " + (url.value.trim() || "") + "\n" +
+              "Service: " + (isSeo ? "$79 Local SEO Mini Audit" : "$99 Landing Page Preview") + "\n\nThanks!";
+            return "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+          }
+          send.addEventListener("click", function (e) {
+            e.preventDefault();
+            window.location.href = buildMailto();
+          });
+          f.addEventListener("submit", function (e) { e.preventDefault(); window.location.href = buildMailto(); });
+          f.appendChild(send);
+
+          var copy = el("button", "cl-copy", "Copy email address");
+          copy.type = "button";
+          var status = el("p", "cl-copy-status");
+          status.setAttribute("aria-live", "polite");
+          copy.addEventListener("click", function () {
+            function done() { status.textContent = "Copied " + EMAIL + " — paste it into your email app."; }
+            function fallback() {
+              var t = document.createElement("textarea");
+              t.value = EMAIL; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+              document.body.appendChild(t); t.select();
+              var ok = false;
+              try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+              document.body.removeChild(t);
+              if (ok) done(); else status.textContent = "Email: " + EMAIL;
+            }
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(EMAIL).then(done, fallback);
+            } else fallback();
+          });
+          f.appendChild(copy);
+          f.appendChild(status);
+          var hint = el("p", null, ["Using webmail? Copy the address and email ", ""]);
+          hint.textContent = "";
+          hint.appendChild(document.createTextNode("Using webmail? Send your details to "));
+          hint.appendChild(mailLink(""));
+          hint.appendChild(document.createTextNode("."));
+          hint.style.fontSize = ".82rem"; hint.style.color = "#5b6472";
+          f.appendChild(hint);
+
+          log.appendChild(f);
+          scrollDown();
+          if (window.matchMedia("(min-width: 760px)").matches) biz.focus({ preventScroll: true });
+        }
+
+        function openChat() {
+          panel.hidden = false;
+          launch.setAttribute("aria-expanded", "true");
+          greet();
+          if (window.matchMedia("(min-width: 760px)").matches) input.focus({ preventScroll: true });
+          else closeBtn.focus({ preventScroll: true });
+        }
+        function closeChat() {
+          panel.hidden = true;
+          launch.setAttribute("aria-expanded", "false");
+          launch.focus({ preventScroll: true });
+        }
+        launch.addEventListener("click", openChat);
+        closeBtn.addEventListener("click", closeChat);
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && !panel.hidden) closeChat();
+        });
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var text = input.value.trim();
+          if (!text) return;
+          userMsg(text);
+          input.value = "";
+          handleIntent(detect(text));
+        });
+      })();
+    </script>
 
     <div class="modal" id="sample-modal" hidden>
       <div class="modal-backdrop" data-close-modal></div>
