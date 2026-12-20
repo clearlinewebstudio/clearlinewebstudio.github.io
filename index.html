@@ -1034,6 +1034,35 @@
             revisions: function () {
               botMsg([["Happy to help with revisions or custom requests. Just reply in your preview email thread or write to ", mailLink("Clearline question"), " and we'll get back to you."]]);
             },
+            both: function () {
+              botMsg([
+                "Yes — you can get both the $99 Mobile-Friendly Landing Page and the $79 Local SEO & Google Business Profile Tune-Up together ($178 USD one-time, no monthly fees).",
+                "We'll start with your free homepage preview and 1-page Local SEO mini audit first so you can review everything before paying a cent."
+              ]);
+              var m = botMsg([["Want to see both free previews? "]]);
+              var b = el("button", "cl-chip cl-chip-primary", "Request a free preview");
+              b.type = "button";
+              b.addEventListener("click", function () { handleIntent("request", "landing"); });
+              m.lastChild.appendChild(b);
+            },
+            security: function () {
+              botMsg([
+                "No logins or passwords are ever needed for either service.",
+                "For the $99 landing page, we deliver a ready-to-upload HTML/CSS zip with a 1-page setup guide. For the $79 Local SEO & GBP Tune-Up, everything comes as a copy-paste fix pack you apply yourself in minutes."
+              ]);
+            },
+            demos: function () {
+              listMsg("You can test two live mobile-friendly demos right now:", [
+                [link("demo-plumbing.html", "Northside Plumbing & Heating (Plumbing Demo)", true)],
+                [link("demo-auto-repair.html", "Harborline Auto Care (Auto Repair Demo)", true)]
+              ], "Or scroll to the Live Demos section on this page.");
+            },
+            location: function () {
+              botMsg([
+                "Yes — we work remotely with English-speaking local service businesses worldwide, including Southeast Asia (Singapore, Malaysia, Philippines, Thailand, Indonesia, Vietnam) as well as the US, UK, Australia, New Zealand, Ireland, and Canada.",
+                "All pricing is one-time in USD and payable via PayPal or major credit/debit cards."
+              ]);
+            },
             contact: function () {
               botMsg([["You can reach us anytime at ", mailLink(""), ". Or use the quick request below and we'll reply within 48 hours."]]);
             },
@@ -1059,6 +1088,10 @@
           var previewWord = has(/preview|sample|demo/);
 
           if (has(/get started|sign me up|i want (one|a preview|to start)|request (a )?(free )?(preview|audit|mini)|contact|reach you|talk to|get in touch|interested|hire/)) return "request";
+          if ((landing && seo) || (has(/both|bundle.*service|combine|together/) && (landing || seo || has(/service/)))) return "both";
+          if (has(/password|login|log in|credentials|account access|admin access|give you.*access/)) return "security";
+          if (has(/example|examples|live demo|demos|portfolio|show me.*work|previous work|sample site/)) return "demos";
+          if (has(/singapore|malaysia|philippines|thailand|indonesia|vietnam|southeast asia|sea|asia|uk|australia|canada|new zealand|ireland|country|countries|international|worldwide|global|where are you|work with businesses/)) return "location";
           if (seo) return "seo";
           if (has(/how long|turnaround|how fast|how soon|when will|48|delivery time/)) return "turnaround";
           if (has(/pay|payment|paypal|credit card|debit|card/)) return "payment";
