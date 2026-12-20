@@ -15,7 +15,17 @@
       content="Clean, phone-friendly websites for local contractors and service pros. Free homepage preview first. $99 flat if you keep it."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/logo.png" />
+    <link rel="canonical" href="https://clearlinewebstudio.github.io/" />
+    <meta property="og:url" content="https://clearlinewebstudio.github.io/" />
+    <meta property="og:image" content="https://clearlinewebstudio.github.io/logo.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@clearline_web" />
+    <meta name="twitter:title" content="Clearline Web Studio" />
+    <meta
+      name="twitter:description"
+      content="Clean, phone-friendly websites for local contractors and service pros. Free homepage preview first. $99 flat if you keep it."
+    />
+    <meta name="twitter:image" content="https://clearlinewebstudio.github.io/logo.png" />
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="/favicon-16.png" type="image/png" sizes="16x16" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -28,6 +38,24 @@
     />
     <script type="module" crossorigin src="/assets/index-BSoBTQc9.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-Ba3JeV8x.css">
+    <style>
+      .kit-head { max-width: 44rem; margin-bottom: 1.8rem; }
+      .kit-cards { display: grid; gap: 1.2rem; grid-template-columns: 1fr; }
+      .kit-card { position: relative; display: flex; flex-direction: column; background: #12243f; border: 1px solid #234066; border-radius: 18px; padding: 1.4rem; }
+      .kit-card h3 { color: var(--white); font-size: 1.3rem; }
+      .kit-card p { color: #cbd5e1; }
+      .kit-card .kit-list { grid-template-columns: 1fr; margin-bottom: 1.3rem; flex: 1 1 auto; }
+      .kit-card .btn { width: 100%; text-align: center; }
+      .kit-card-featured { border-color: var(--sky-bright); box-shadow: 0 0 0 1px var(--sky-bright); }
+      .kit-badge { align-self: flex-start; margin: 0 0 .8rem; padding: .25rem .7rem; border-radius: 999px; background: var(--sky-bright); color: var(--navy-deep); font-family: var(--font-display); font-size: .78rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+      .kit-price { font-family: var(--font-display); font-weight: 700; font-size: 1.6rem; color: var(--sky-bright); margin: 0 0 .8rem; }
+      .kit-price s { font-size: 1.05rem; color: #94a3b8; font-weight: 500; margin-left: .35rem; }
+      .btn-outline-light { background: transparent; color: var(--white); border-color: #3b5a85; }
+      .btn-outline-light:hover { background: #1b3354; color: var(--white); border-color: var(--sky-bright); }
+      @media (min-width: 760px) { .kit-cards { grid-template-columns: repeat(2, 1fr); } }
+      @media (min-width: 980px) { .kit-cards { grid-template-columns: repeat(3, 1fr); } }
+      @media (max-width: 759px) { .kit-card .btn { width: 100%; } }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -52,7 +80,7 @@
         <nav class="site-nav" id="site-nav" aria-label="Primary">
           <a href="#how">How It Works</a>
           <a href="#samples">Sample Layouts</a>
-          <a href="#templates">Templates</a>
+          <a href="#templates">Templates &amp; Kits</a>
           <a href="#faq">FAQ</a>
           <a
             class="btn btn-primary header-cta"
@@ -364,49 +392,87 @@
       </section>
 
       <section class="section kit-section" id="templates" aria-labelledby="templates-title">
-        <div class="wrap kit-grid">
-          <div>
-            <p class="eyebrow eyebrow-on-dark">Digital Tools for Contractors</p>
-            <h2 id="templates-title">Contractor Estimate &amp; Invoice Kit — $24</h2>
+        <div class="wrap">
+          <div class="kit-head">
+            <p class="eyebrow eyebrow-on-dark">Digital Tools for Home Service Businesses</p>
+            <h2 id="templates-title">Templates &amp; Kits</h2>
             <p class="section-intro on-dark">
-              A practical workbook for quoting jobs, tracking costs, and sending a clean
-              invoice. One-time download. No monthly SaaS subscription.
+              Practical spreadsheets and printable paperwork for quoting jobs, tracking
+              costs, and getting paid. One-time download. No monthly SaaS subscription.
             </p>
-            <ul class="kit-list">
-              <li>6-tab Excel workbook</li>
-              <li>4 printable PDFs</li>
-              <li>Job Cost &amp; Markup Calculator</li>
-              <li>Branded Estimate</li>
-              <li>Invoice</li>
-              <li>Change Order Form</li>
-              <li>Expense Tracker</li>
-              <li>Quick-Start Guide</li>
-            </ul>
-            <a
-              class="btn btn-sky"
-              href="https://rhyleh.gumroad.com/l/contractor-estimate-invoice-kit"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Get the Kit on Gumroad — $24</a
-            >
           </div>
 
-          <div class="workbook" aria-hidden="true">
-            <div class="workbook-tabs">
-              <span>Job Cost</span>
-              <span>Estimate</span>
-              <span>Invoice</span>
-              <span>Change Order</span>
-              <span>Expenses</span>
-              <span>Start</span>
-            </div>
-            <div class="workbook-sheet">
-              <p class="workbook-title">Job Cost &amp; Markup</p>
-              <div class="workbook-row"><span>Materials</span><span>$1,240</span></div>
-              <div class="workbook-row"><span>Labor</span><span>$860</span></div>
-              <div class="workbook-row"><span>Markup</span><span>28%</span></div>
-              <div class="workbook-row total"><span>Estimate total</span><span>$2,688</span></div>
-            </div>
+          <div class="kit-cards">
+            <article class="kit-card">
+              <h3>Contractor Estimate &amp; Invoice Kit — $24</h3>
+              <p class="kit-price">$24</p>
+              <p>
+                A 6-tab auto-calculating Excel workbook plus 4 printable PDFs for solo
+                contractors, handymen, and trades.
+              </p>
+              <ul class="kit-list">
+                <li>6-tab Excel workbook</li>
+                <li>4 printable PDFs</li>
+                <li>Job Cost &amp; Markup Calculator</li>
+                <li>Branded Estimate</li>
+                <li>Invoice</li>
+                <li>Change Order Form</li>
+                <li>Expense Tracker</li>
+                <li>Quick-Start Guide</li>
+              </ul>
+              <a
+                class="btn btn-outline-light"
+                href="https://rhyleh.gumroad.com/l/contractor-estimate-invoice-kit"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Get the Kit on Gumroad — $24</a
+              >
+            </article>
+
+            <article class="kit-card">
+              <h3>Cleaning Business Quote Calculator &amp; Pricing Kit — $19</h3>
+              <p class="kit-price">$19</p>
+              <p>
+                A 5-tab Excel quote calculator plus 4 printable PDFs for standard, deep,
+                and move-out cleaning quotes, with add-ons and recurring discounts.
+              </p>
+              <ul class="kit-list">
+                <li>5-tab Excel quote calculator</li>
+                <li>4 printable PDFs</li>
+                <li>Standard, deep &amp; move-out quotes</li>
+                <li>Add-on services pricing</li>
+                <li>Recurring-client discounts</li>
+              </ul>
+              <a
+                class="btn btn-outline-light"
+                href="https://rhyleh.gumroad.com/l/cleaning-business-quote-calculator"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Get the Cleaning Kit — $19</a
+              >
+            </article>
+
+            <article class="kit-card kit-card-featured">
+              <p class="kit-badge">Best Value · Save $8</p>
+              <h3>Home Services Paperwork Bundle — $35</h3>
+              <p class="kit-price">$35 <s>$43</s></p>
+              <p>
+                Both kits in one download: the Contractor Estimate &amp; Invoice Kit and
+                the Cleaning Business Quote Calculator &amp; Pricing Kit.
+              </p>
+              <ul class="kit-list">
+                <li>Contractor Estimate &amp; Invoice Kit</li>
+                <li>Cleaning Business Quote Calculator &amp; Pricing Kit</li>
+                <li>Save $8 vs. $43 bought separately</li>
+              </ul>
+              <a
+                class="btn btn-sky"
+                href="https://rhyleh.gumroad.com/l/home-services-paperwork-bundle"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Get the Bundle on Gumroad — $35</a
+              >
+            </article>
           </div>
         </div>
       </section>
@@ -547,6 +613,21 @@
             target="_blank"
             rel="noopener noreferrer"
             >Contractor Estimate &amp; Invoice Kit — $24</a
+          >
+          <a
+            href="https://rhyleh.gumroad.com/l/cleaning-business-quote-calculator"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Cleaning Business Quote Calculator &amp; Pricing Kit — $19</a
+          >
+          <a
+            href="https://rhyleh.gumroad.com/l/home-services-paperwork-bundle"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Home Services Paperwork Bundle — $35</a
+          >
+          <a href="https://rhyleh.gumroad.com" target="_blank" rel="noopener noreferrer"
+            >Clearline Web Studio on Gumroad</a
           >
           <a
             href="https://www.paypal.com/ncp/payment/PLB-2P6FM36NXXJ5"
