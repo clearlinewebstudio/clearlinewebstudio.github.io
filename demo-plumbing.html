@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Northside Plumbing &amp; Heating — Sample Landing Page by Clearline Web Studio</title>
+<meta name="description" content="Sample $99 mobile-friendly landing page for a fictional local plumbing and heating business, built by Clearline Web Studio." />
+<meta name="robots" content="noindex" />
+<meta name="theme-color" content="#0f2340" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --navy:#0f2340; --navy-2:#16345c; --navy-deep:#0a1a30;
+  --amber:#f59e0b; --amber-d:#d97706; --amber-soft:#fef3c7;
+  --ink:#1e293b; --muted:#52607a; --line:#e2e8f0; --bg:#f7f8fb; --white:#fff;
+  --radius:16px; --shadow:0 12px 30px -14px rgba(15,35,64,.28);
+  --fd:"Outfit",system-ui,sans-serif; --fb:"Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--fb);color:var(--ink);background:var(--white);line-height:1.6;font-size:16px}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fd);line-height:1.15;margin:0 0 .6em;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1120px,100% - 2rem);margin-inline:auto}
+.preview{position:sticky;top:0;z-index:60;background:#08162b;color:#e2e8f0;font-size:.875rem;border-bottom:2px solid var(--amber)}
+.preview .wrap{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;padding:.5rem 0;flex-wrap:wrap}
+.preview p{margin:0;font-weight:500}
+.preview strong{color:#fff}
+.preview-actions{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
+.preview a.back{display:inline-flex;align-items:center;gap:.35rem;background:#1b3354;color:#fff;text-decoration:none;padding:.35rem .8rem;border-radius:999px;font-weight:600}
+.preview a.back:hover{background:#27446e}
+.preview a.want{color:#fcd34d;font-weight:600;text-underline-offset:3px}
+.site-head{background:var(--white);border-bottom:1px solid var(--line)}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--navy);font-family:var(--fd);font-weight:800;font-size:1.15rem;line-height:1.1}
+.logo small{display:block;font-family:var(--fb);font-weight:500;font-size:.72rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+.logo-mark{width:40px;height:40px;border-radius:12px;background:var(--navy);display:grid;place-items:center;flex:none}
+.nav{display:flex;gap:1.4rem;align-items:center}
+.nav a{text-decoration:none;font-weight:600;color:#334155;font-size:.95rem}
+.nav a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.8rem 1.25rem;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:var(--fb);font-size:1rem;line-height:1.2;transition:transform .15s,background .15s,box-shadow .15s}
+.btn:active{transform:translateY(1px)}
+.btn-amber{background:var(--amber);color:#1b1405;box-shadow:0 8px 20px -8px rgba(245,158,11,.7)}
+.btn-amber:hover{background:#fbbf24}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-sm{padding:.55rem .95rem;font-size:.92rem;border-radius:10px}
+.hero{background:radial-gradient(900px 500px at 85% 10%,rgba(245,158,11,.18),transparent 60%),linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:clamp(2.5rem,6vw,5rem) 0 clamp(2.8rem,6vw,5.2rem)}
+.hero-grid{display:grid;gap:2.4rem;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:.45rem;background:rgba(245,158,11,.15);color:#fcd34d;border:1px solid rgba(245,158,11,.35);padding:.3rem .8rem;border-radius:999px;font-weight:600;font-size:.85rem;margin-bottom:1.1rem}
+.hero h1{font-size:clamp(2.1rem,5.6vw,3.6rem);margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .lead{font-size:clamp(1.05rem,2vw,1.2rem);color:#dbe4f0;max-width:36rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 1.2rem}
+.hero-note{display:flex;align-items:center;gap:.5rem;color:#b9c7db;font-size:.92rem;margin:0}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:1.5rem;backdrop-filter:blur(6px)}
+.hero-card h3{font-size:1.2rem;margin-bottom:.2rem}
+.hero-card .sub{color:#c3d0e2;font-size:.92rem;margin-bottom:1rem}
+.hero-list{list-style:none;margin:0 0 1.2rem;padding:0;display:grid;gap:.7rem}
+.hero-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.96rem;color:#eef3fa}
+.ico-check{width:22px;height:22px;flex:none;border-radius:50%;background:var(--amber);color:var(--navy);display:grid;place-items:center;margin-top:2px}
+.price-box{display:flex;justify-content:space-between;align-items:center;gap:1rem;background:rgba(245,158,11,.12);border:1px dashed rgba(245,158,11,.5);border-radius:14px;padding:.85rem 1rem}
+.price-box b{font-family:var(--fd);font-size:1.05rem;white-space:nowrap}
+.price-box span{font-size:.85rem;color:#fde68a;text-align:right}
+.trust{background:var(--navy-deep);color:#e5edf7}
+.trust ul{list-style:none;margin:0;padding:.95rem 0;display:grid;gap:.7rem}
+.trust li{display:flex;align-items:center;gap:.65rem;font-weight:600;font-size:.96rem}
+.trust .t-ico{width:34px;height:34px;border-radius:10px;background:rgba(245,158,11,.16);color:var(--amber);display:grid;place-items:center;flex:none}
+section{padding:clamp(3rem,7vw,5rem) 0}
+.sec-head{max-width:42rem;margin-bottom:2.2rem}
+.eyebrow{font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-d);margin:0 0 .5rem}
+.sec-head p{color:var(--muted)}
+.services{background:var(--bg)}
+.grid-3{display:grid;gap:1.1rem}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .18s,box-shadow .18s,border-color .18s}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cbd8ea}
+.svc-ico{width:48px;height:48px;border-radius:14px;background:var(--navy);color:var(--amber);display:grid;place-items:center;margin-bottom:1rem}
+.svc h3{font-size:1.18rem;color:var(--navy)}
+.svc p{color:var(--muted);margin:0;font-size:.96rem}
+.reviews{background:#fff}
+.rev{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;display:flex;flex-direction:column}
+.stars{color:var(--amber);letter-spacing:2px;font-size:1rem;margin-bottom:.6rem}
+.rev blockquote{margin:0 0 1rem;color:#334155;font-size:.98rem;flex:1}
+.rev-who{display:flex;align-items:center;gap:.7rem}
+.avatar{width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700;font-family:var(--fd)}
+.rev-who b{display:block;font-size:.95rem;color:var(--navy)}
+.rev-who span{font-size:.82rem;color:var(--muted)}
+.sample-tag{display:inline-block;font-size:.75rem;font-weight:600;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.15rem .6rem;margin-top:1rem}
+.area{background:var(--navy);color:#fff}
+.area-grid{display:grid;gap:2rem;align-items:center}
+.area p{color:#c9d6e8}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.chips li{display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:.45rem .9rem;border-radius:999px;font-weight:600;font-size:.93rem}
+.chips li svg{color:var(--amber)}
+.contact{background:var(--bg)}
+.contact-grid{display:grid;gap:2rem}
+.contact-side .info{display:flex;gap:.9rem;align-items:flex-start;padding:1rem 0;border-top:1px solid var(--line)}
+.info-ico{width:42px;height:42px;border-radius:12px;background:var(--amber-soft);color:var(--amber-d);display:grid;place-items:center;flex:none}
+.info b{display:block;color:var(--navy)}
+.info span,.info a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.info a{color:var(--navy);font-weight:700}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow)}
+.form-card h3{color:var(--navy);font-size:1.4rem;margin-bottom:.3rem}
+.form-card .sub{color:var(--muted);font-size:.94rem;margin-bottom:1.2rem}
+.fields{display:grid;gap:1rem}
+label{display:grid;gap:.35rem;font-weight:600;font-size:.9rem;color:#334155}
+input,select,textarea{font:inherit;font-weight:400;color:var(--ink);padding:.75rem .85rem;border:1.5px solid #cbd5e1;border-radius:10px;background:#fff;width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(245,158,11,.35);border-color:var(--amber)}
+textarea{min-height:110px;resize:vertical}
+.form-card .btn{width:100%;margin-top:1.2rem}
+.form-msg{display:none;margin:1rem 0 0;padding:.85rem 1rem;border-radius:12px;background:#ecfdf5;border:1px solid #6ee7b7;color:#065f46;font-size:.93rem;font-weight:500}
+.form-msg.show{display:block}
+.form-note{font-size:.8rem;color:var(--muted);margin:.8rem 0 0;text-align:center}
+.footer{background:var(--navy-deep);color:#b9c7db;padding:2.4rem 0 2rem;font-size:.92rem}
+.footer-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.2rem;align-items:flex-start}
+.footer .logo{color:#fff}
+.footer p{margin:.6rem 0 0;max-width:34rem}
+.footer a{color:#fcd34d}
+.demo-strip{margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);font-size:.86rem;color:#93a6c0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (min-width:760px){
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .trust ul{grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .trust li{justify-content:center}
+  .area-grid{grid-template-columns:1fr 1.2fr}
+  .contact-grid{grid-template-columns:.9fr 1.1fr;gap:3rem}
+}
+@media (min-width:900px){
+  .hero-grid{grid-template-columns:1.15fr .85fr;gap:3rem}
+}
+@media (max-width:759px){
+  .nav a:not(.btn){display:none}
+  .nav .btn{display:inline-flex}
+  .preview .wrap{justify-content:center;text-align:center;padding:.45rem 0}
+  .preview-actions{justify-content:center}
+}
+@media (min-width:760px){ .nav .btn-call{display:inline-flex} }
+.nav .btn-call{display:none}
+</style>
+</head>
+<body>
+<div class="preview" role="note">
+  <div class="wrap">
+    <p><strong>Sample $99 Mobile-Friendly Landing Page</strong> by Clearline Web Studio</p>
+    <div class="preview-actions">
+      <a class="back" href="https://clearlinewebstudio.github.io/">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        Back to Clearline</a>
+      <a class="want" href="mailto:rhyleherrera2509@gmail.com?subject=Free%20Homepage%20Preview%20Request">Want one for your business?</a>
+    </div>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c3.2 4 6 7.2 6 10.6a6 6 0 0 1-12 0C6 9.7 8.8 6.5 12 2.5z"/><path d="M9.5 14.2a2.6 2.6 0 0 0 2.4 2.6"/></svg>
+      </span>
+      <span>Northside<small>Plumbing &amp; Heating</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#areas">Service Area</a>
+      <a href="#callback">Contact</a>
+      <a class="btn btn-amber btn-sm btn-call" href="tel:+15550142890">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        (555) 014-2890</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Same-day appointments across the north side</span>
+        <h1>Fast, honest plumbing &amp; heating <em>when you need&nbsp;it.</em></h1>
+        <p class="lead">Leaks, burst pipes, no hot water, or a cold house? A licensed Northside technician will show up on time, explain your options, and give you a flat price before any work begins.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-amber" href="tel:+15550142890">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (555) 014-2890</a>
+          <a class="btn btn-ghost" href="#callback">Request a Callback</a>
+        </div>
+        <p class="hero-note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>
+          Real person answers the phone · Day &amp; night</p>
+      </div>
+      <aside class="hero-card" aria-label="Why choose Northside">
+        <h3>Why homeowners call Northside</h3>
+        <p class="sub">Straight answers, clean work, no surprise invoices.</p>
+        <ul class="hero-list">
+          <li><span class="ico-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>Arrival window confirmed before we leave</li>
+          <li><span class="ico-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>Upfront flat price, approved by you first</li>
+          <li><span class="ico-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>Shoe covers, drop cloths &amp; a tidy cleanup</li>
+          <li><span class="ico-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>Workmanship guarantee on every job</li>
+        </ul>
+        <div class="price-box"><b>Free estimate</b><span>on repairs &amp; replacements when you're on site</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="trust" aria-label="Our promises">
+    <div class="wrap">
+      <ul>
+        <li><span class="t-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>24/7 Emergency Service</li>
+        <li><span class="t-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3.5v5.6c0 5-3.4 9.3-8 10.9-4.6-1.6-8-5.9-8-10.9V5.5L12 2z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></svg></span>Licensed &amp; Insured</li>
+        <li><span class="t-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4L13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/></svg></span>Upfront Flat Pricing</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Our services</p>
+        <h2>Plumbing &amp; heating help, done right the first time</h2>
+        <p>From a dripping faucet to a cold boiler in January, our licensed technicians handle the everyday fixes and the emergencies.</p>
+      </div>
+      <div class="grid-3">
+        <article class="svc"><div class="svc-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c3 3.8 5.5 6.8 5.5 10a5.5 5.5 0 0 1-11 0C6.5 9.8 9 6.8 12 3z"/><path d="M3 21h18"/></svg></div><h3>Burst Pipes &amp; Leaks</h3><p>We shut off the water, find the source, and repair burst or leaking pipes quickly to limit water damage.</p></article>
+        <article class="svc"><div class="svc-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M9 7h6M9 11h6M12 16v3"/></svg></div><h3>Water Heater Repair</h3><p>No hot water, strange noises, or leaks? We repair and replace tank and tankless water heaters.</p></article>
+        <article class="svc"><div class="svc-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h6v6M4 10h12a4 4 0 0 1 4 4v6"/><path d="M16 20h8M20 17v6"/></svg></div><h3>Drain Cleaning</h3><p>Slow or clogged kitchen, bath, and floor drains cleared with the right tools, not guesswork.</p></article>
+        <article class="svc"><div class="svc-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c3.5 0 6-2.4 6-5.6 0-2.3-1.2-3.8-2.4-5.1-.3 1.4-1 2.2-1.8 2.6.3-3.3-1.3-6.3-4.3-8.4.2 2.6-.9 4.3-2.2 5.8C6 12.6 6 14.2 6 16.4 6 19.6 8.5 22 12 22z"/></svg></div><h3>Boiler &amp; Heating</h3><p>Boiler repairs, annual servicing, and heating tune-ups to keep your home warm all winter.</p></article>
+        <article class="svc"><div class="svc-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-3z"/><path d="M6 12V5a2 2 0 0 1 4 0M7 20l-1 2M18 20l1 2"/></svg></div><h3>Bathroom Fixtures</h3><p>Faucets, toilets, showers, and valves installed or replaced with neat, leak-free finishes.</p></article>
+        <article class="svc"><div class="svc-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8 10.5h5"/></svg></div><h3>Sewer Line Inspection</h3><p>Camera inspections that pinpoint blockages, root intrusion, and damaged sewer lines before digging.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">What neighbors say</p>
+        <h2>Trusted by homeowners around the north side</h2>
+        <p>Sample reviews shown for this preview. On your live site, these would be your real customer reviews.</p>
+      </div>
+      <div class="grid-3">
+        <figure class="rev" style="margin:0"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“A pipe burst in our basement on a Sunday night. They answered right away, arrived within the hour, and the flat price was exactly what they quoted.”</blockquote><figcaption class="rev-who"><span class="avatar">JM</span><span><b>Sample customer · J.M.</b><span>Burst pipe repair</span></span></figcaption></figure>
+        <figure class="rev" style="margin:0"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Our water heater died in the middle of winter. The technician explained the options without any pressure and had hot water back the same day.”</blockquote><figcaption class="rev-who"><span class="avatar">SR</span><span><b>Sample customer · S.R.</b><span>Water heater replacement</span></span></figcaption></figure>
+        <figure class="rev" style="margin:0"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Polite, on time, and they left everything spotless. The boiler has run perfectly since the service. We'll be calling Northside again.”</blockquote><figcaption class="rev-who"><span class="avatar">DL</span><span><b>Sample customer · D.L.</b><span>Boiler service</span></span></figcaption></figure>
+      </div>
+      <span class="sample-tag">Sample testimonials for preview purposes</span>
+    </div>
+  </section>
+
+  <section class="area" id="areas">
+    <div class="wrap area-grid">
+      <div>
+        <p class="eyebrow" style="color:var(--amber)">Service area</p>
+        <h2>Proudly serving the north side &amp; nearby towns</h2>
+        <p>Not sure if we cover your street? Give us a call and we'll let you know right away. Town names shown are examples for this preview.</p>
+      </div>
+      <ul class="chips">
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Northside</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Maple Ridge</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Lakeview</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Cedar Falls</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Eastbrook</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Hillcrest</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Riverside</li>
+        <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Oak Park</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="callback">
+    <div class="wrap contact-grid">
+      <div class="contact-side">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Request a fast callback</h2>
+        <p style="color:var(--muted)">Tell us what's going on and a Northside team member will call you back to confirm a time. For urgent leaks or no heat, calling is fastest.</p>
+        <div class="info"><span class="info-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div><b>Phone (sample number)</b><a href="tel:+15550142890">(555) 014-2890</a></div></div>
+        <div class="info"><span class="info-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>Hours</b><span>Office: Mon–Sat 7am–7pm · Emergency line: 24/7</span></div></div>
+        <div class="info"><span class="info-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3.5v5.6c0 5-3.4 9.3-8 10.9-4.6-1.6-8-5.9-8-10.9V5.5L12 2z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></svg></span><div><b>Licensed &amp; insured</b><span>Background-checked technicians on every visit</span></div></div>
+      </div>
+      <form class="form-card" id="callback-form" novalidate>
+        <h3>Request a Fast Callback</h3>
+        <p class="sub">We'll call you back shortly to schedule your visit.</p>
+        <div class="fields">
+          <label>Full name<input type="text" name="name" autocomplete="name" placeholder="Jane Smith" required /></label>
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel" placeholder="(555) 000-0000" required /></label>
+          <label>What do you need help with?
+            <select name="service">
+              <option>Burst pipe or leak</option><option>Water heater</option><option>Clogged drain</option><option>Boiler or heating</option><option>Bathroom fixture</option><option>Sewer line inspection</option><option>Something else</option>
+            </select></label>
+          <label>Details (optional)<textarea name="details" placeholder="Tell us briefly what's happening"></textarea></label>
+        </div>
+        <button class="btn btn-amber" type="submit">Request Callback</button>
+        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        <p class="form-note">Demo form on a sample page — nothing is sent or stored.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c3.2 4 6 7.2 6 10.6a6 6 0 0 1-12 0C6 9.7 8.8 6.5 12 2.5z"/></svg></span><span>Northside<small>Plumbing &amp; Heating</small></span></a>
+        <p>Sample business for demonstration. Phone numbers, reviews, towns, and business details on this page are fictional examples.</p>
+      </div>
+      <div>
+        <a class="btn btn-amber btn-sm" href="mailto:rhyleherrera2509@gmail.com?subject=Free%20Homepage%20Preview%20Request">Get a free homepage preview</a>
+      </div>
+    </div>
+    <div class="demo-strip">This page is a sample preview created by <a href="https://clearlinewebstudio.github.io/">Clearline Web Studio</a>. Northside Plumbing &amp; Heating is a fictional business.</div>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  var form=document.getElementById('callback-form');
+  var msg=document.getElementById('form-msg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=form.elements.name.value.trim();
+    var phone=form.elements.phone.value.trim();
+    if(!name||!phone){
+      msg.textContent='Please enter your name and phone number so we can call you back.';
+      msg.classList.add('show');
+      msg.style.background='#fff7ed';msg.style.borderColor='#fdba74';msg.style.color='#9a3412';
+      return;
+    }
+    msg.removeAttribute('style');
+    msg.textContent='Thanks, '+name+'! Demo preview — on your live site, inquiries go straight to your email or phone.';
+    msg.classList.add('show');
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>

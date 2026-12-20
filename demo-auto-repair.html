@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Harborline Auto Care — Sample Landing Page by Clearline Web Studio</title>
+<meta name="description" content="Sample $99 mobile-friendly landing page for a fictional independent auto repair and diagnostics shop, built by Clearline Web Studio." />
+<meta name="robots" content="noindex" />
+<meta name="theme-color" content="#1c2128" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --char:#1c2128; --char-2:#262d37; --char-3:#313a47; --ink:#1f2933; --muted:#5b6775;
+  --warm:#faf7f2; --paper:#fffdfa; --line:#e4ddd2; --crimson:#d7263d; --crimson-d:#b01b30;
+  --steel:#3d6f9e; --steel-l:#9cc3e6;
+  --fd:"Barlow Condensed","Arial Narrow",sans-serif; --fb:"Barlow",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--fb);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fd);line-height:1.02;margin:0 0 .5em;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(2rem,4.6vw,3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,100% - 2rem);margin-inline:auto}
+.preview{position:sticky;top:0;z-index:60;background:#0f1318;color:#e5e7eb;font-size:.9rem;border-bottom:3px solid var(--crimson)}
+.preview .wrap{display:flex;align-items:center;justify-content:space-between;gap:.5rem 1rem;padding:.5rem 0;flex-wrap:wrap}
+.preview p{margin:0;font-weight:500}
+.preview strong{color:#fff}
+.preview-actions{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap}
+.preview a.back{display:inline-flex;align-items:center;gap:.35rem;background:#2a313b;color:#fff;text-decoration:none;padding:.32rem .8rem;border-radius:6px;font-weight:600}
+.preview a.back:hover{background:#3a4350}
+.preview a.want{color:#fca5b0;font-weight:600;text-underline-offset:3px}
+.site-head{background:var(--char);color:#fff;border-bottom:1px solid #333b46}
+.site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.65rem;text-decoration:none;color:#fff;font-family:var(--fd);font-weight:800;font-size:1.5rem;text-transform:uppercase;line-height:1}
+.logo b{color:#ff5a6e}
+.logo small{display:block;font-family:var(--fb);font-weight:500;font-size:.7rem;letter-spacing:.16em;color:#a8b3c2;margin-top:3px}
+.logo-mark{width:42px;height:42px;border-radius:8px;background:var(--crimson);display:grid;place-items:center;flex:none;transform:skewX(-8deg)}
+.logo-mark svg{transform:skewX(8deg)}
+.nav{display:flex;gap:1.5rem;align-items:center}
+.nav a{text-decoration:none;font-weight:600;color:#d4dae2;font-family:var(--fd);font-size:1.1rem;text-transform:uppercase;letter-spacing:.04em}
+.nav a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.8rem 1.4rem;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:var(--fd);font-size:1.2rem;text-transform:uppercase;letter-spacing:.04em;line-height:1.1;transition:background .15s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn-red{background:var(--crimson);color:#fff;box-shadow:0 10px 24px -10px rgba(215,38,61,.8)}
+.btn-red:hover{background:var(--crimson-d)}
+.btn-outline{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.07)}
+.btn-dark{background:var(--char);color:#fff}
+.btn-sm{padding:.5rem 1rem;font-size:1.05rem}
+.hero{position:relative;background:var(--char);color:#fff;overflow:hidden;padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,6vw,5rem)}
+.hero::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.035) 0 2px,transparent 2px 26px);pointer-events:none}
+.hero::after{content:"";position:absolute;top:0;right:-10%;width:48%;height:100%;background:linear-gradient(160deg,rgba(61,111,158,.35),transparent 70%);clip-path:polygon(25% 0,100% 0,100% 100%,0 100%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;gap:2.4rem;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--fd);text-transform:uppercase;letter-spacing:.14em;font-weight:700;font-size:.95rem;color:var(--steel-l);margin-bottom:1rem}
+.badge::before{content:"";width:28px;height:3px;background:var(--crimson)}
+.hero h1{font-size:clamp(2.7rem,7vw,5rem);margin-bottom:.45em}
+.hero h1 span{color:#ff5a6e}
+.hero .lead{font-size:clamp(1.05rem,2vw,1.22rem);color:#cfd6df;max-width:36rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 0}
+.hours{background:var(--char-2);border:1px solid #3a4451;border-top:4px solid var(--crimson);border-radius:10px;padding:1.5rem}
+.hours h3{font-size:1.6rem;display:flex;align-items:center;gap:.6rem;margin-bottom:.9rem}
+.hours dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:.55rem 1rem}
+.hours dt{color:#c4ccd6}
+.hours dd{margin:0;font-weight:700;text-align:right;white-space:nowrap}
+.hours .phone{margin:1.2rem 0 0;padding-top:1rem;border-top:1px solid #3a4451;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.hours .phone small{color:#a8b3c2;display:block}
+.hours .phone a{font-family:var(--fd);font-size:1.6rem;font-weight:800;color:#fff;text-decoration:none;white-space:nowrap}
+.trust{background:#12161b;color:#e6eaef;border-top:1px solid #2a313b}
+.trust ul{list-style:none;margin:0;padding:1rem 0;display:grid;gap:.8rem}
+.trust li{display:flex;align-items:center;gap:.7rem;font-family:var(--fd);text-transform:uppercase;letter-spacing:.05em;font-weight:700;font-size:1.12rem}
+.trust svg{color:#ff5a6e;flex:none}
+section{padding:clamp(3rem,7vw,5rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2.2rem}
+.eyebrow{font-family:var(--fd);font-weight:700;font-size:1rem;letter-spacing:.16em;text-transform:uppercase;color:var(--crimson);margin:0 0 .4rem}
+.sec-head p{color:var(--muted)}
+.services{background:var(--paper)}
+.grid-3{display:grid;gap:1.1rem}
+.svc{position:relative;background:var(--warm);border:1px solid var(--line);border-radius:10px;padding:1.5rem 1.4rem 1.4rem;overflow:hidden}
+.svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--steel)}
+.svc:hover::before{background:var(--crimson)}
+.svc-ico{width:50px;height:50px;border-radius:8px;background:var(--char);color:#fff;display:grid;place-items:center;margin-bottom:1rem}
+.svc h3{font-size:1.5rem}
+.svc p{color:var(--muted);margin:0;font-size:1rem}
+.steps{background:var(--char);color:#fff}
+.steps .sec-head p{color:#b6c0cc}
+.steps-grid{display:grid;gap:1.2rem;counter-reset:step}
+.step{position:relative;background:var(--char-2);border:1px solid #38424f;border-radius:10px;padding:1.6rem 1.4rem 1.4rem}
+.step .num{font-family:var(--fd);font-weight:800;font-size:3.2rem;line-height:1;color:var(--crimson);display:block;margin-bottom:.6rem}
+.step h3{font-size:1.55rem}
+.step p{color:#c2cbd5;margin:0}
+.reviews{background:var(--warm)}
+.rev{margin:0;background:#fff;border:1px solid var(--line);border-left:4px solid var(--steel);border-radius:8px;padding:1.4rem;display:flex;flex-direction:column}
+.stars{color:#e0a100;letter-spacing:2px;margin-bottom:.6rem}
+.rev blockquote{margin:0 0 1rem;color:#2f3a45;flex:1}
+.rev-who b{display:block}
+.rev-who span{font-size:.88rem;color:var(--muted)}
+.sample-tag{display:inline-block;font-size:.8rem;font-weight:600;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.15rem .6rem;margin-top:1.1rem}
+.contact{background:var(--paper)}
+.contact-grid{display:grid;gap:2rem}
+.side-box{background:var(--char);color:#fff;border-radius:10px;padding:1.6rem;margin-top:1.4rem}
+.side-box h3{font-size:1.5rem;margin-bottom:.8rem}
+.side-row{display:flex;gap:.8rem;align-items:flex-start;padding:.6rem 0}
+.side-row svg{color:#ff5a6e;flex:none;margin-top:3px}
+.side-row a{color:#fff;font-weight:700;text-decoration:none;font-size:1.2rem}
+.side-row small{display:block;color:#a8b3c2;font-size:.85rem}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(1.2rem,3vw,2rem);box-shadow:0 16px 34px -20px rgba(28,33,40,.35)}
+.form-card h3{font-size:1.9rem;margin-bottom:.2rem}
+.form-card .sub{color:var(--muted);margin-bottom:1.2rem}
+.fields{display:grid;gap:1rem}
+label{display:grid;gap:.35rem;font-weight:600;font-size:.95rem}
+input,select,textarea{font:inherit;font-weight:400;color:var(--ink);padding:.75rem .85rem;border:1.5px solid #cfc7ba;border-radius:6px;background:#fff;width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(215,38,61,.25);border-color:var(--crimson)}
+textarea{min-height:100px;resize:vertical}
+.form-card .btn{width:100%;margin-top:1.2rem;border:0}
+.form-msg{display:none;margin:1rem 0 0;padding:.85rem 1rem;border-radius:8px;background:#ecfdf5;border:1px solid #6ee7b7;color:#065f46;font-weight:500}
+.form-msg.show{display:block}
+.form-note{font-size:.85rem;color:var(--muted);margin:.8rem 0 0;text-align:center}
+.footer{background:#12161b;color:#aeb8c4;padding:2.4rem 0 2rem;font-size:.95rem}
+.footer-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.2rem}
+.footer p{margin:.6rem 0 0;max-width:36rem}
+.footer a{color:#fca5b0}
+.demo-strip{margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid #2a313b;font-size:.88rem;color:#8b97a6}
+@media (min-width:760px){
+  .grid-3,.steps-grid{grid-template-columns:repeat(3,1fr)}
+  .trust ul{grid-template-columns:repeat(3,1fr)}
+  .trust li{justify-content:center}
+  .contact-grid{grid-template-columns:.9fr 1.1fr;gap:3rem}
+  .fields.two{grid-template-columns:1fr 1fr}
+}
+@media (min-width:900px){ .hero-grid{grid-template-columns:1.2fr .8fr;gap:3rem} }
+@media (max-width:759px){
+  .nav a:not(.btn){display:none}
+  .preview .wrap{justify-content:center;text-align:center;padding:.45rem 0}
+  .preview-actions{justify-content:center}
+}
+.nav .btn-call{display:none}
+@media (min-width:760px){ .nav .btn-call{display:inline-flex} .nav a.btn{color:#fff} }
+</style>
+</head>
+<body>
+<div class="preview" role="note">
+  <div class="wrap">
+    <p><strong>Sample $99 Mobile-Friendly Landing Page</strong> by Clearline Web Studio</p>
+    <div class="preview-actions">
+      <a class="back" href="https://clearlinewebstudio.github.io/">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+        Back to Clearline</a>
+      <a class="want" href="mailto:rhyleherrera2509@gmail.com?subject=Free%20Homepage%20Preview%20Request">Want one for your business?</a>
+    </div>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4L15 12l-3-3 2.7-2.7z"/></svg></span>
+      <span>Harborline <b>Auto Care</b><small>Repair · Diagnostics · Maintenance</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How It Works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#book">Book</a>
+      <a class="btn btn-red btn-sm btn-call" href="tel:+15550147320">Call (555) 014-7320</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">Independent auto repair &amp; diagnostics</span>
+        <h1>Honest repairs.<br /><span>Clear answers.</span><br />Back on the road.</h1>
+        <p class="lead">Check-engine light on, brakes squealing, or a strange noise you can't place? Harborline gives you a proper diagnosis, explains your options in plain English, and only does the work you approve.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-red" href="tel:+15550147320">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call (555) 014-7320</a>
+          <a class="btn btn-outline" href="#book">Book an Appointment</a>
+        </div>
+      </div>
+      <aside class="hours" aria-label="Shop hours">
+        <h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff5a6e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Shop hours</h3>
+        <dl>
+          <dt>Monday – Friday</dt><dd>7:30 AM – 6:00 PM</dd>
+          <dt>Saturday</dt><dd>8:00 AM – 2:00 PM</dd>
+          <dt>Sunday</dt><dd>Closed</dd>
+        </dl>
+        <div class="phone"><div><small>Service desk (sample number)</small><a href="tel:+15550147320">(555) 014-7320</a></div></div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="trust" aria-label="Why drivers choose Harborline">
+    <div class="wrap">
+      <ul>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></svg>ASE-Certified Techs</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3.5v5.6c0 5-3.4 9.3-8 10.9-4.6-1.6-8-5.9-8-10.9V5.5L12 2z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></svg>24-Month / 24k-Mile Warranty</li>
+        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>Same-Day Diagnostics</li>
+      </ul>
+    </div>
+  </div>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">What we fix</p>
+        <h2>Full-service repair for most makes &amp; models</h2>
+        <p>From routine maintenance to tricky electrical faults, our technicians diagnose first and repair only what's needed.</p>
+      </div>
+      <div class="grid-3">
+        <article class="svc"><div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div><h3>Brake Service</h3><p>Pads, rotors, calipers, and fluid checks so you stop smoothly and safely every time.</p></article>
+        <article class="svc"><div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 10l2.5-3 2.5 4 2-2.5 3 1.5"/></svg></div><h3>Engine Diagnostics</h3><p>Check-engine lights, rough running, and electrical faults traced with modern scan tools.</p></article>
+        <article class="svc"><div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V8l6-4h6v6h2a2 2 0 0 1 2 2v8"/><path d="M4 20h16M9 10h4"/></svg></div><h3>Oil &amp; Fluid Maintenance</h3><p>Oil changes plus coolant, transmission, brake, and power steering fluid service.</p></article>
+        <article class="svc"><div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11M12 5l-2 2M12 5l2 2M12 19l-2-2M12 19l2-2"/></svg></div><h3>AC &amp; Heating</h3><p>AC recharge, leak checks, heater cores, and blowers to keep the cabin comfortable year-round.</p></article>
+        <article class="svc"><div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4c4 0 4 4 7 4s3-4 7-4M5 20c4 0 4-4 7-4s3 4 7 4"/><path d="M8 8v8M16 8v8"/></svg></div><h3>Suspension &amp; Steering</h3><p>Shocks, struts, ball joints, tie rods, and alignment checks for a smooth, controlled ride.</p></article>
+        <article class="svc"><div class="svc-ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6l1 3h3v14H5V7h3l1-3z"/><path d="M9 14l2 2 4-4"/></svg></div><h3>Pre-Purchase Inspections</h3><p>Buying a used car? Get a thorough multi-point inspection before you hand over the money.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow" style="color:#ff5a6e">How it works</p>
+        <h2>Three simple steps, no surprises</h2>
+        <p>You always know what's wrong, what it costs, and when it'll be ready.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step"><span class="num">01</span><h3>Drop off or book</h3><p>Call or send a request with your vehicle and the symptoms. We'll find a time that works for you.</p></div>
+        <div class="step"><span class="num">02</span><h3>Diagnose &amp; approve</h3><p>We inspect, explain the findings, and give you a written estimate. Nothing is done without your OK.</p></div>
+        <div class="step"><span class="num">03</span><h3>Repair &amp; drive away</h3><p>Approved repairs are completed by certified techs, road-tested, and backed by our warranty.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Driver reviews</p>
+        <h2>What local drivers say</h2>
+        <p>Sample reviews shown for this preview. On your live site, these would be your real customer reviews.</p>
+      </div>
+      <div class="grid-3">
+        <figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Two other shops wanted to replace my whole transmission. Harborline found a loose sensor, fixed it the same day, and saved me a fortune.”</blockquote><figcaption class="rev-who"><b>Sample customer · M.T.</b><span>Engine diagnostics</span></figcaption></figure>
+        <figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“They called before doing any extra work and walked me through the estimate line by line. Honest and fast. My brakes feel brand new.”</blockquote><figcaption class="rev-who"><b>Sample customer · A.K.</b><span>Brake service</span></figcaption></figure>
+        <figure class="rev"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I booked a pre-purchase inspection on a used SUV. They caught a coolant leak the seller never mentioned. Worth every penny.”</blockquote><figcaption class="rev-who"><b>Sample customer · R.P.</b><span>Pre-purchase inspection</span></figcaption></figure>
+      </div>
+      <span class="sample-tag">Sample testimonials for preview purposes</span>
+    </div>
+  </section>
+
+  <section class="contact" id="book">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Book a visit</p>
+        <h2>Request an appointment or callback</h2>
+        <p style="color:var(--muted)">Tell us about your vehicle and what's going on. We'll confirm a time that fits your schedule.</p>
+        <div class="side-box">
+          <h3>Talk to the service desk</h3>
+          <div class="side-row"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><a href="tel:+15550147320">(555) 014-7320</a><small>Sample number for this preview</small></div></div>
+          <div class="side-row"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><span>Mon–Fri 7:30 AM – 6:00 PM · Sat 8:00 AM – 2:00 PM</span><small>Closed Sundays</small></div></div>
+          <div class="side-row"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3.5v5.6c0 5-3.4 9.3-8 10.9-4.6-1.6-8-5.9-8-10.9V5.5L12 2z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></svg><div><span>Repairs backed by a 24-month / 24k-mile warranty</span></div></div>
+        </div>
+      </div>
+      <form class="form-card" id="book-form" novalidate>
+        <h3>Appointment Request</h3>
+        <p class="sub">We'll call or text to confirm your slot.</p>
+        <div class="fields two">
+          <label>Full name<input type="text" name="name" autocomplete="name" placeholder="Alex Driver" required /></label>
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel" placeholder="(555) 000-0000" required /></label>
+        </div>
+        <div class="fields" style="margin-top:1rem">
+          <div class="fields two">
+            <label>Vehicle (year, make, model)<input type="text" name="vehicle" placeholder="2018 Honda Civic" /></label>
+            <label>Service needed
+              <select name="service"><option>Brake service</option><option>Engine diagnostics</option><option>Oil &amp; fluid maintenance</option><option>AC &amp; heating</option><option>Suspension &amp; steering</option><option>Pre-purchase inspection</option><option>Something else</option></select></label>
+          </div>
+          <label>Preferred day &amp; time<input type="text" name="when" placeholder="e.g. Tuesday morning" /></label>
+          <label>What's going on? (optional)<textarea name="details" placeholder="Describe the noise, warning light, or issue"></textarea></label>
+        </div>
+        <button class="btn btn-red" type="submit">Send Request</button>
+        <p class="form-msg" id="form-msg" role="status" aria-live="polite"></p>
+        <p class="form-note">Demo form on a sample page — nothing is sent or stored.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong style="color:#fff;font-family:var(--fd);font-size:1.4rem;text-transform:uppercase">Harborline Auto Care</strong>
+        <p>Sample business for demonstration. Phone numbers, reviews, hours, and business details on this page are fictional examples.</p>
+      </div>
+      <div><a class="btn btn-red btn-sm" href="mailto:rhyleherrera2509@gmail.com?subject=Free%20Homepage%20Preview%20Request" style="text-decoration:none">Get a free homepage preview</a></div>
+    </div>
+    <div class="demo-strip">This page is a sample preview created by <a href="https://clearlinewebstudio.github.io/">Clearline Web Studio</a>. Harborline Auto Care is a fictional business.</div>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  var form=document.getElementById('book-form');
+  var msg=document.getElementById('form-msg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=form.elements.name.value.trim();
+    var phone=form.elements.phone.value.trim();
+    if(!name||!phone){
+      msg.textContent='Please enter your name and phone number so we can confirm your appointment.';
+      msg.classList.add('show');
+      msg.style.background='#fff7ed';msg.style.borderColor='#fdba74';msg.style.color='#9a3412';
+      return;
+    }
+    msg.removeAttribute('style');
+    msg.textContent='Thanks, '+name+'! Demo preview — on your live site, inquiries go straight to your email or phone.';
+    msg.classList.add('show');
+    form.reset();
+  });
+})();
+</script>
+</body>
+</html>
