@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>White-Label Landing Pages for Marketing Agencies | Clearline Web Studio</title>
+    <meta
+      name="description"
+      content="Unbranded static HTML landing pages for small marketing agencies, built from your brief and delivered by email within 48 hours. $149 per page after one free page."
+    />
+    <meta name="robots" content="noindex" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root{--navy:#0f1e36;--navy-deep:#0b1628;--sky:#0ea5e9;--sky-bright:#38bdf8;--sky-ink:#0369a1;--paper:#f8fafc;--white:#ffffff;--slate:#334155;--slate-soft:#475569;--line:#e2e8f0;--shadow:0 18px 40px rgba(11,22,40,.08);--radius:18px;--header-h:72px;--font-display:"Outfit","Segoe UI",sans-serif;--font-body:"Source Sans 3","Segoe UI",sans-serif}
+      *,*:before,*:after{box-sizing:border-box}
+      html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 12px)}
+      body{margin:0;color:var(--slate);background:var(--paper);font-family:var(--font-body);font-size:1.0625rem;line-height:1.6;overflow-wrap:break-word}
+      img{max-width:100%;display:block}
+      a{color:var(--sky-ink)}
+      a:hover{color:var(--navy)}
+      h1,h2,h3{font-family:var(--font-display);color:var(--navy);line-height:1.15;letter-spacing:-.03em;margin:0 0 .7rem}
+      h1{font-size:clamp(2.1rem,6vw,3.5rem)}
+      h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+      h3{font-size:1.25rem}
+      p{margin:0 0 1rem}
+      .wrap{width:min(1120px,calc(100% - 2rem));margin-inline:auto}
+      .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+      .skip-link{position:absolute;left:1rem;top:-4rem;z-index:80;background:var(--navy);color:var(--white);padding:.6rem .9rem;border-radius:8px}
+      .skip-link:focus{top:.8rem}
+      .site-header{position:sticky;top:0;z-index:40;background:#f8fafceb;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+      .header-inner{min-height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.6rem 0}
+      .brand{display:flex;align-items:center;gap:.7rem;color:var(--navy);text-decoration:none;font-family:var(--font-display);font-weight:600;letter-spacing:-.03em}
+      .brand img{width:40px;height:40px;border-radius:10px}
+      .brand small{display:block;font-family:var(--font-body);font-weight:600;font-size:.78rem;letter-spacing:.02em;color:var(--sky-ink)}
+      .site-nav{display:flex;align-items:center;gap:.2rem 1.1rem;flex-wrap:wrap}
+      .site-nav a{color:var(--navy);text-decoration:none;font-weight:600}
+      .site-nav a.btn{color:var(--white)}
+      .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.75rem 1.15rem;border-radius:12px;border:1px solid transparent;font-family:var(--font-display);font-weight:600;font-size:.98rem;text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease,border-color .15s ease;text-align:center}
+      .btn:hover{transform:translateY(-1px)}
+      .btn-primary{background:var(--navy);color:var(--white)}
+      .btn-primary:hover{background:var(--navy-deep);color:var(--white)}
+      .btn-secondary{background:var(--white);color:var(--navy);border-color:#cbd5e1}
+      .btn-secondary:hover{border-color:var(--navy);color:var(--navy)}
+      .btn-sky{background:var(--sky);color:var(--navy-deep)}
+      .btn-sky:hover{background:var(--sky-bright);color:var(--navy-deep)}
+      .hero{padding:2.6rem 0 3.2rem}
+      .hero-grid{display:grid;gap:2.2rem;align-items:center}
+      .eyebrow{display:inline-flex;align-items:center;gap:.55rem;margin:0 0 .85rem;color:var(--sky-ink);font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+      .eyebrow:before{content:"";width:26px;height:3px;border-radius:3px;background:var(--sky)}
+      .lead{font-size:1.15rem;color:var(--slate)}
+      .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+      .hero-points{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;list-style:none;padding:0;margin:1.3rem 0 0;color:var(--slate-soft);font-weight:600;font-size:.95rem}
+      .hero-points li{display:flex;align-items:center;gap:.45rem}
+      .hero-points li:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sky)}
+      .hero-card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:1.3rem;box-shadow:var(--shadow)}
+      .hero-card h2{font-size:1.3rem}
+      .mock{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:1rem;background:var(--paper)}
+      .mock-bar{display:flex;align-items:center;gap:.35rem;padding:.5rem .7rem;background:#e8eef5;border-bottom:1px solid var(--line)}
+      .mock-bar span{width:8px;height:8px;border-radius:50%;background:#94a3b8}
+      .mock-bar em{margin-left:.4rem;flex:1;font-style:normal;font-size:.75rem;color:var(--slate-soft);background:var(--white);border:1px solid var(--line);border-radius:6px;padding:.1rem .45rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      .mock-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:.7rem .9rem;background:#1f3b2d;color:#fff;font-family:var(--font-display);font-weight:600;font-size:.9rem}
+      .mock-top b{background:#f2b441;color:#1f3b2d;border-radius:999px;padding:.2rem .6rem;font-size:.78rem}
+      .mock-body{padding:.9rem}
+      .mock-body strong{display:block;font-family:var(--font-display);color:#1f3b2d;font-size:1.15rem;line-height:1.2;margin-bottom:.35rem}
+      .mock-body p{font-size:.9rem;margin-bottom:.6rem}
+      .mock-row{display:grid;grid-template-columns:1fr 1fr;gap:.45rem}
+      .mock-row span{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .55rem;font-size:.82rem;font-weight:600;color:#1f3b2d}
+      .file-list{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.95rem}
+      .file-list li{display:flex;justify-content:space-between;gap:.8rem;padding:.4rem 0;border-bottom:1px dashed var(--line)}
+      .file-list li:last-child{border-bottom:0}
+      .file-list code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--navy);font-size:.9rem}
+      .file-list span{color:var(--slate-soft)}
+      .section{padding:3.4rem 0}
+      .section-alt{background:var(--white);border-block:1px solid var(--line)}
+      .section-intro{max-width:720px;color:var(--slate-soft)}
+      .cards{display:grid;gap:1rem;margin-top:1.6rem}
+      .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem 1.2rem .5rem;box-shadow:0 8px 20px #0b162808}
+      .section-alt .card{background:var(--paper)}
+      .card .ico{display:inline-grid;place-items:center;width:40px;height:40px;margin-bottom:.7rem;border-radius:11px;background:#e0f2fe;color:var(--sky-ink)}
+      .card .ico svg{width:22px;height:22px}
+      .steps{display:grid;gap:1rem;padding:0;margin:1.6rem 0 0;list-style:none;counter-reset:step}
+      .steps li{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.15rem .4rem;box-shadow:0 8px 20px #0b162808}
+      .step-num{display:inline-grid;place-items:center;width:34px;height:34px;margin-bottom:.7rem;border-radius:10px;background:var(--navy);color:var(--white);font-family:var(--font-display);font-weight:700}
+      .two-col{display:grid;gap:1.2rem;margin-top:1.6rem}
+      .panel{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:1.4rem 1.3rem .6rem;box-shadow:var(--shadow)}
+      .section-alt .panel{background:var(--paper)}
+      .ticks{list-style:none;padding:0;margin:0 0 1rem;display:grid;gap:.55rem}
+      .ticks li{position:relative;padding-left:1.7rem}
+      .ticks li:before{content:"";position:absolute;left:0;top:.38rem;width:1.05rem;height:1.05rem;border-radius:50%;background:#e0f2fe url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-6.5' fill='none' stroke='%230369a1' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+      .pricing-grid{display:grid;gap:1.6rem;align-items:start;margin-top:1.4rem}
+      .price-card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:1.4rem;box-shadow:var(--shadow)}
+      .price-kicker{margin:0;color:var(--sky-ink);font-weight:700}
+      .price{color:var(--navy);font-family:var(--font-display);margin:.2rem 0 .8rem}
+      .price span{font-size:2.8rem;font-weight:700;letter-spacing:-.04em}
+      .free-note{background:#e0f2fe;color:var(--navy);border-radius:14px;padding:.9rem 1rem;margin:0 0 1rem}
+      .note{color:var(--slate-soft);font-size:.95rem}
+      .sample-box{display:grid;gap:1.2rem;align-items:center;background:var(--navy);color:#dbe7f3;border-radius:22px;padding:1.6rem 1.4rem}
+      .sample-box h2,.sample-box h3{color:var(--white)}
+      .sample-box p{color:#cbd5e1}
+      .sample-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1rem;padding:0;list-style:none}
+      .sample-meta li{border:1px solid #2c4a73;border-radius:999px;padding:.25rem .7rem;font-size:.88rem;color:#e2e8f0}
+      .faq-wrap{max-width:800px}
+      .faq-list{display:grid;gap:.7rem;margin-top:1.3rem}
+      .faq-list details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem}
+      .faq-list summary{cursor:pointer;font-family:var(--font-display);font-weight:600;color:var(--navy);padding:.85rem 0}
+      .faq-list details p{color:var(--slate-soft)}
+      .contact-card{display:grid;gap:1.4rem;background:var(--white);border:1px solid var(--line);border-radius:22px;padding:1.4rem;box-shadow:var(--shadow);align-items:center}
+      .contact-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+      .site-footer{background:var(--navy-deep);color:#cbd5e1;padding:2.2rem 0 1.4rem;margin-top:3rem}
+      .footer-grid{display:grid;gap:1.4rem}
+      .footer-brand{display:flex;gap:.8rem;align-items:flex-start}
+      .footer-brand img{width:44px;height:44px;border-radius:11px}
+      .footer-brand strong{color:var(--white);font-family:var(--font-display)}
+      .footer-brand p{margin:.25rem 0 0}
+      .footer-links{display:flex;flex-wrap:wrap;gap:.2rem 1.2rem}
+      .footer-links a{color:#e2e8f0;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+      .footer-links a:hover{color:var(--sky-bright)}
+      .footer-base{margin-top:1.2rem;padding-top:1rem;border-top:1px solid #1e3354}
+      .footer-base p{margin:0}
+      :focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+      @media(min-width:760px){
+        .hero{padding:3.4rem 0 4rem}
+        .hero-grid{grid-template-columns:1.1fr .9fr}
+        .cards{grid-template-columns:repeat(3,1fr)}
+        .steps{grid-template-columns:repeat(4,1fr)}
+        .two-col,.pricing-grid,.contact-card,.footer-grid{grid-template-columns:1fr 1fr}
+        .sample-box{grid-template-columns:1.3fr .7fr;padding:2rem}
+        .price-card,.contact-card{padding:1.7rem}
+      }
+      @media(max-width:759px){
+        .site-nav a:not(.btn){display:none}
+        .hero-actions .btn,.contact-actions .btn,.sample-cta .btn{width:100%}
+        .brand span{font-size:.98rem}
+      }
+      @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <img src="data:image/png;base64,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" width="40" height="40" alt="" />
+          <span>Clearline Web Studio<small>For marketing agencies</small></span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#included">What's included</a>
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a class="btn btn-primary" href="mailto:rhyleherrera2509@gmail.com?subject=Free%20unbranded%20landing%20page%20for%20our%20agency&body=Hi%20Clearline%2C%0A%0AWe%27d%20like%20the%20one%20free%20unbranded%20landing%20page.%0A%0AAgency%20name%3A%0AAgency%20website%3A%0AClient%20business%20(or%20a%20past%20project%20we%20can%20use%20as%20a%20test)%3A%0A%0AThanks%2C">Request a free page</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">White-label landing pages</p>
+            <h1 id="hero-title">Landing pages for your clients, delivered unbranded</h1>
+            <p class="lead">
+              Clearline Web Studio builds static HTML landing pages for small marketing agencies.
+              Send a brief, and we email back a finished, mobile-friendly page within 48 hours.
+              Your name goes on it. Ours doesn't.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="mailto:rhyleherrera2509@gmail.com?subject=Free%20unbranded%20landing%20page%20for%20our%20agency&body=Hi%20Clearline%2C%0A%0AWe%27d%20like%20the%20one%20free%20unbranded%20landing%20page.%0A%0AAgency%20name%3A%0AAgency%20website%3A%0AClient%20business%20(or%20a%20past%20project%20we%20can%20use%20as%20a%20test)%3A%0A%0AThanks%2C">Request your one free page</a>
+              <a class="btn btn-secondary" href="sample/index.html">See the unbranded sample</a>
+            </div>
+            <ul class="hero-points">
+              <li>One free page to try us</li>
+              <li>$149 USD per page after that</li>
+              <li>48 hours from a complete brief</li>
+            </ul>
+          </div>
+
+          <aside class="hero-card" aria-label="What you receive">
+            <div class="mock" aria-hidden="true">
+              <div class="mock-bar"><span></span><span></span><span></span><em>yourclient.example</em></div>
+              <div class="mock-top">Your Client's Business <b>Call</b></div>
+              <div class="mock-body">
+                <strong>A clear headline, a clear next step.</strong>
+                <p>Built from your brief, with your client's services, area and contact details.</p>
+                <div class="mock-row"><span>Services</span><span>Service area</span><span>Call or enquire</span><span>FAQ</span></div>
+              </div>
+            </div>
+            <h2>What lands in your inbox</h2>
+            <ul class="file-list">
+              <li><code>index.html</code> <span>page with inline CSS</span></li>
+              <li><code>assets/</code> <span>images and icons used</span></li>
+              <li><code>README.txt</code> <span>how to upload and edit text</span></li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="included" aria-labelledby="included-title">
+        <div class="wrap">
+          <h2 id="included-title">What you get</h2>
+          <p class="section-intro">One finished landing page per brief, ready for you to review, adjust and hand to your client under your own brand.</p>
+          <div class="cards">
+            <article class="card">
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h8M8 16h5"/></svg></span>
+              <h3>A complete static page</h3>
+              <p>Hand-coded HTML and CSS in one file, responsive on phones, tablets and desktops, with click-to-call, email and map links where the brief calls for them.</p>
+            </article>
+            <article class="card">
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></span>
+              <h3>Built from your brief</h3>
+              <p>You send the client's business details, services, offer, tone and any brand colours or logo. We write the page structure and draft the copy from what you give us.</p>
+            </article>
+            <article class="card">
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4-8 4-8-4 8-4z"/><path d="M4 12l8 4 8-4M4 17l8 4 8-4"/></svg></span>
+              <h3>Unbranded files</h3>
+              <p>No Clearline name, logo, credit or link anywhere in the page or its source code. Nothing identifies who built it.</p>
+            </article>
+            <article class="card">
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <h3>48-hour turnaround</h3>
+              <p>The first version is emailed within 48 hours of receiving a complete brief. If something essential is missing, we'll ask before the clock starts.</p>
+            </article>
+            <article class="card">
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5l2 2M20 12a8 8 0 0 1-14 5l-2-2"/><path d="M20 4v5h-5M4 20v-5h5"/></svg></span>
+              <h3>Two rounds of revisions</h3>
+              <p>Each page includes two rounds of changes to layout, copy or styling, based on feedback you send in one email per round.</p>
+            </article>
+            <article class="card">
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+              <h3>Confidential by default</h3>
+              <p>We deal only with your agency. We don't contact your clients, and we don't show your clients' pages in our portfolio or samples.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="wrap">
+          <h2 id="how-title">How it works</h2>
+          <p class="section-intro">Everything happens by email. There's no portal to learn and no account to set up.</p>
+          <ol class="steps">
+            <li><span class="step-num">1</span><h3>Ask for the free page</h3><p>Email us and we'll send the short brief template.</p></li>
+            <li><span class="step-num">2</span><h3>Send the brief</h3><p>Reply with the filled-in brief and any logo, photos or brand colours you want used.</p></li>
+            <li><span class="step-num">3</span><h3>Review the page</h3><p>Within 48 hours you receive the files by email, plus screenshots for a quick look.</p></li>
+            <li><span class="step-num">4</span><h3>Revise, then use it</h3><p>Send up to two rounds of changes. Then upload the page wherever your client is hosted.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="pricing" aria-labelledby="pricing-title">
+        <div class="wrap">
+          <h2 id="pricing-title">Pricing for agencies</h2>
+          <div class="pricing-grid">
+            <div class="price-card">
+              <p class="price-kicker">White-label landing page</p>
+              <p class="price"><span>$149</span> USD per page</p>
+              <p class="free-note"><strong>Your first page is free.</strong> Try one unbranded page from a real brief before you decide whether to order more.</p>
+              <ul class="ticks">
+                <li>Static HTML landing page built from your brief</li>
+                <li>Unbranded files, delivered by email within 48 hours</li>
+                <li>Two rounds of revisions</li>
+                <li>Confidential: no contact with your clients</li>
+                <li>Full rights to the delivered page once paid</li>
+              </ul>
+              <p class="note">Payment is by PayPal invoice after you approve the page. No subscription, no minimum order.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="mailto:rhyleherrera2509@gmail.com?subject=Free%20unbranded%20landing%20page%20for%20our%20agency&body=Hi%20Clearline%2C%0A%0AWe%27d%20like%20the%20one%20free%20unbranded%20landing%20page.%0A%0AAgency%20name%3A%0AAgency%20website%3A%0AClient%20business%20(or%20a%20past%20project%20we%20can%20use%20as%20a%20test)%3A%0A%0AThanks%2C">Request your one free page</a>
+              </div>
+            </div>
+            <div>
+              <h3>Why the agency price differs from our public price</h3>
+              <p>
+                Our public site offers local businesses a $99 landing page redesign. The agency service is different:
+                you get unbranded files you can present as your own work, a page built from your brief rather than
+                from an existing site, two rounds of revisions, confidential handling, and full ownership of the files.
+              </p>
+              <h3>Not included</h3>
+              <ul class="ticks">
+                <li>Hosting, domains or publishing (you upload the files)</li>
+                <li>Contact forms that send email, booking systems or online payments</li>
+                <li>WordPress, Shopify or other CMS builds</li>
+                <li>Copywriting from scratch without brief details, logo design or stock photo licences</li>
+              </ul>
+              <p class="note">Buttons can link to a form, booking page or payment page your client already uses.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="terms" aria-labelledby="terms-title">
+        <div class="wrap">
+          <h2 id="terms-title">Revisions, confidentiality and ownership</h2>
+          <div class="two-col">
+            <div class="panel">
+              <h3>Revisions</h3>
+              <ul class="ticks">
+                <li>Two rounds of revisions per page are included.</li>
+                <li>A round is one email listing the changes you want.</li>
+                <li>Changes to the brief after work starts, such as a different business, offer or page structure, count as a new brief.</li>
+              </ul>
+              <h3>Turnaround</h3>
+              <ul class="ticks">
+                <li>First version within 48 hours of a complete brief.</li>
+                <li>Revision rounds are returned within 48 hours of receiving your feedback.</li>
+              </ul>
+            </div>
+            <div class="panel">
+              <h3>Confidentiality</h3>
+              <ul class="ticks">
+                <li>We communicate only with your agency, never with your clients.</li>
+                <li>Your briefs, client details and finished pages are not shared with anyone else.</li>
+                <li>Pages made for your clients are not shown in our portfolio, demos or samples.</li>
+              </ul>
+              <h3>Ownership of files</h3>
+              <ul class="ticks">
+                <li>The free page is yours to keep and use, paid or not.</li>
+                <li>For paid pages, once payment is received your agency owns the delivered files and may edit, rebrand, host and resell them.</li>
+                <li>Third-party items you supply, such as logos, photos or fonts, stay under their own licences.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="sample" aria-labelledby="sample-title">
+        <div class="wrap">
+          <div class="sample-box">
+            <div>
+              <h2 id="sample-title">See an unbranded sample</h2>
+              <p>A landing page for a fictional dog grooming studio, built the way an agency page would be delivered: no studio name, no credit, no link back.</p>
+              <ul class="sample-meta">
+                <li>Fictional business</li>
+                <li>Placeholder contact details</li>
+                <li>Static HTML</li>
+              </ul>
+            </div>
+            <div class="sample-cta">
+              <a class="btn btn-sky" href="sample/index.html">Open the sample page</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="wrap faq-wrap">
+          <h2 id="faq-title">Questions agencies ask</h2>
+          <div class="faq-list">
+            <details open>
+              <summary>What does the free page include?</summary>
+              <p>One unbranded landing page built from your brief, with the same two rounds of revisions as a paid page. There's no obligation to order more.</p>
+            </details>
+            <details>
+              <summary>Will your name appear anywhere?</summary>
+              <p>No. Agency pages carry no Clearline name, logo, credit or link, in the visible page or in the source code.</p>
+            </details>
+            <details>
+              <summary>What counts as a complete brief?</summary>
+              <p>The business name, what it does, the services or offer to feature, the area it serves, the contact details and call to action to use, and any logo, photos or brand colours. We send a short template, and if something essential is missing we'll ask for it before starting.</p>
+            </details>
+            <details>
+              <summary>Who writes the copy?</summary>
+              <p>We draft headings and page copy from the details in your brief. If you send finished copy, we use it as written.</p>
+            </details>
+            <details>
+              <summary>Can you add a contact form or booking system?</summary>
+              <p>The pages are static HTML, so they don't process form submissions. Buttons can link to your client's email, phone, WhatsApp, or an existing form, booking or payment page.</p>
+            </details>
+            <details>
+              <summary>Where can the page be hosted?</summary>
+              <p>Anywhere that serves static files, including your client's current host. We deliver the files; you or your client upload them.</p>
+            </details>
+            <details>
+              <summary>Will you contact our client?</summary>
+              <p>No. We work only with your agency.</p>
+            </details>
+            <details>
+              <summary>How do we pay?</summary>
+              <p>By PayPal invoice, sent after you approve the page. There's no payment for the free first page.</p>
+            </details>
+            <details>
+              <summary>Can we order several pages?</summary>
+              <p>Yes. Send one brief per page. Each page is priced separately, and we'll confirm timing when several briefs arrive together.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+          <div class="contact-card">
+            <div>
+              <h2 id="contact-title">Try one free unbranded page</h2>
+              <p>Email us with your agency name and the client business (or a past project) you'd like the page for. We'll reply with the brief template.</p>
+              <p class="note">Clearline Web Studio · <a href="mailto:rhyleherrera2509@gmail.com">rhyleherrera2509@gmail.com</a></p>
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="mailto:rhyleherrera2509@gmail.com?subject=Free%20unbranded%20landing%20page%20for%20our%20agency&body=Hi%20Clearline%2C%0A%0AWe%27d%20like%20the%20one%20free%20unbranded%20landing%20page.%0A%0AAgency%20name%3A%0AAgency%20website%3A%0AClient%20business%20(or%20a%20past%20project%20we%20can%20use%20as%20a%20test)%3A%0A%0AThanks%2C">Request your one free page</a>
+              <a class="btn btn-secondary" href="sample/index.html">See the sample</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img src="data:image/png;base64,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" width="44" height="44" alt="" />
+            <div>
+              <strong>Clearline Web Studio</strong>
+              <p>White-label static landing pages for marketing agencies.</p>
+            </div>
+          </div>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="https://clearlinewebstudio.github.io/">Main site</a>
+            <a href="sample/index.html">Unbranded sample</a>
+            <a href="mailto:rhyleherrera2509@gmail.com">Email us</a>
+          </nav>
+        </div>
+        <div class="footer-base"><p>© 2026 Clearline Web Studio</p></div>
+      </div>
+    </footer>
+  </body>
+</html>
